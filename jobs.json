@@ -1,6 +1,17 @@
 {
  "discover": {
-  "missing": []
+  "defer_since": null,
+  "defers": 0,
+  "every": "1d",
+  "kind": "script",
+  "last_end": "2026-12-19T01:23:03Z",
+  "last_start": "2026-12-19T01:22:39Z",
+  "last_status": "ok",
+  "missing": [],
+  "next_try": null,
+  "reason": "",
+  "run": "50424753454",
+  "waiting": {}
  },
  "doctor": {
   "kind": "doctor",
@@ -19,7 +30,9 @@
   "next_try": null,
   "reason": "",
   "run": "50391840179",
-  "waiting": {}
+  "waiting": {
+   "goal": "2026-12-19T01:23:03Z"
+  }
  },
  "suggest": {
   "missing": [
