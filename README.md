@@ -46,7 +46,18 @@ Public repos with the topic `made-with-pivotal` and a `pivotal.toml`, most stars
 repo's own `discover` job. The tags say what each one uses.
 
 <!-- made-with-pivotal:start -->
-No repos yet: be the first. Add the topic `made-with-pivotal` to yours.
+- [0xctx/pivotal-contrib](https://github.com/0xctx/pivotal-contrib) - AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR. ★ 0 `agent · issues · skills`
+- [0xctx/pivotal-kb](https://github.com/0xctx/pivotal-kb) - A YouTube channel becomes a searchable site with chat, updated on its own. [Live site](https://0xctx.github.io/pivotal-kb/). ★ 0 `agent · pages · queue · schedule · models · store`
+- [0xctx/pivotal-lab](https://github.com/0xctx/pivotal-lab) - The newest open models on your own Modal or Kaggle GPU endpoint: a weekly Hugging Face scout, a bench, a playground. [Live site](https://0xctx.github.io/pivotal-lab/). ★ 0 `pages · schedule · models`
+- [0xctx/pivotal-profile](https://github.com/0xctx/pivotal-profile) - Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve. ★ 0 `agent · schedule`
+- [0xctx/awesome-pivotal](https://github.com/0xctx/awesome-pivotal) - Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal. [Live site](https://0xctx.github.io/awesome-pivotal/). ★ 0 `agent · issues · pages · schedule · skills · auto-merge`
+- [0xctx/pivotal-piv](https://github.com/0xctx/pivotal-piv) - An idea in an issue becomes a PRD, a plan another maker's model approves, tickets built side by side, and one PR. [Live site](https://0xctx.github.io/pivotal-piv/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-arcade](https://github.com/0xctx/pivotal-arcade) - Ask for a game in an issue. An AI builds it. It goes live with your name on it. [Live site](https://0xctx.github.io/pivotal-arcade/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-audit](https://github.com/0xctx/pivotal-audit) - Audit, fix and deploy Solidity on Base Sepolia: Slither, AI-written Foundry PoCs, and a deploy the audit gates. [Live site](https://0xctx.github.io/pivotal-audit/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-brain](https://github.com/0xctx/pivotal-brain) - A private second brain: capture in an issue, an agent files it in a Markdown wiki, TODAY.md says what is due. ★ 0 `agent · issues · schedule · models · skills · auto-merge · store`
+- [0xctx/pivotal-social](https://github.com/0xctx/pivotal-social) - An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time. ★ 0 `agent · schedule · skills`
+- [0xctx/pivotal-tracker](https://github.com/0xctx/pivotal-tracker) - The AI x onchain pulse: free models, the coding-agent star race, stablecoins, TVL and fees, charted from git. [Live site](https://0xctx.github.io/pivotal-tracker/). ★ 0 `agent · issues · pages · schedule · models · skills`
+- [0xctx/pivotal-starter](https://github.com/0xctx/pivotal-starter) - Try Pivotal in five minutes: scripts, agents, the issue-to-PR factory, describe-a-job automation, Cloudflare sites. [Live site](https://0xctx.github.io/pivotal-starter/). ★ 0 `agent · issues · pages · schedule · models · skills · mcp`
 <!-- made-with-pivotal:end -->
 
 ## Skills for agents
