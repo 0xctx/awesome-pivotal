@@ -1,5 +1,35 @@
 [
  {
+  "repo": "0xctx/pivotal-social",
+  "description": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
+  "stars": 0,
+  "site": "",
+  "jobs": 2,
+  "features": [
+   "agent",
+   "schedule",
+   "skills"
+  ],
+  "updated": "2026-12-21"
+ },
+ {
+  "repo": "0xctx/pivotal-brain",
+  "description": "A private second brain: capture in an issue, an agent files it in a Markdown wiki, TODAY.md says what is due",
+  "stars": 0,
+  "site": "",
+  "jobs": 4,
+  "features": [
+   "agent",
+   "issues",
+   "schedule",
+   "models",
+   "skills",
+   "auto-merge",
+   "store"
+  ],
+  "updated": "2026-12-21"
+ },
+ {
   "repo": "0xctx/pivotal-contrib",
   "description": "AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR",
   "stars": 0,
@@ -11,93 +41,6 @@
    "skills"
   ],
   "updated": "2026-12-18"
- },
- {
-  "repo": "0xctx/pivotal-kb",
-  "description": "A YouTube channel becomes a searchable site with chat, updated on its own",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-kb/",
-  "jobs": 5,
-  "features": [
-   "agent",
-   "pages",
-   "queue",
-   "schedule",
-   "models",
-   "store"
-  ],
-  "updated": "2026-12-19"
- },
- {
-  "repo": "0xctx/pivotal-lab",
-  "description": "The newest open models on your own Modal or Kaggle GPU endpoint: a weekly Hugging Face scout, a bench, a playground",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-lab/",
-  "jobs": 3,
-  "features": [
-   "pages",
-   "schedule",
-   "models"
-  ],
-  "updated": "2026-12-19"
- },
- {
-  "repo": "0xctx/pivotal-profile",
-  "description": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
-  "stars": 0,
-  "site": "",
-  "jobs": 2,
-  "features": [
-   "agent",
-   "schedule"
-  ],
-  "updated": "2026-12-18"
- },
- {
-  "repo": "0xctx/awesome-pivotal",
-  "description": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
-  "stars": 0,
-  "site": "https://0xctx.github.io/awesome-pivotal/",
-  "jobs": 3,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "skills",
-   "auto-merge"
-  ],
-  "updated": "2026-12-18"
- },
- {
-  "repo": "0xctx/pivotal-piv",
-  "description": "An idea in an issue becomes a PRD, a plan another maker's model approves, tickets built side by side, and one PR",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-piv/",
-  "jobs": 5,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "skills"
-  ],
-  "updated": "2026-12-18"
- },
- {
-  "repo": "0xctx/pivotal-arcade",
-  "description": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-arcade/",
-  "jobs": 4,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "skills"
-  ],
-  "updated": "2026-12-19"
  },
  {
   "repo": "0xctx/pivotal-audit",
@@ -115,34 +58,91 @@
   "updated": "2026-12-18"
  },
  {
-  "repo": "0xctx/pivotal-brain",
-  "description": "A private second brain: capture in an issue, an agent files it in a Markdown wiki, TODAY.md says what is due",
+  "repo": "0xctx/pivotal-lab",
+  "description": "The newest open models on your own Modal or Kaggle GPU endpoint: a weekly Hugging Face scout, a bench, a playground",
   "stars": 0,
-  "site": "",
-  "jobs": 4,
+  "site": "https://0xctx.github.io/pivotal-lab/",
+  "jobs": 3,
   "features": [
-   "agent",
-   "issues",
+   "pages",
    "schedule",
-   "models",
-   "skills",
-   "auto-merge",
-   "store"
+   "models"
   ],
   "updated": "2026-12-19"
  },
  {
-  "repo": "0xctx/pivotal-social",
-  "description": "An agent drafts tomorrow's post, you approve by merging, and it goes out to Bluesky on time",
+  "repo": "0xctx/pivotal-piv",
+  "description": "An idea in an issue becomes a PRD, a plan another maker's model approves, tickets built side by side, and one PR",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-piv/",
+  "jobs": 5,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills"
+  ],
+  "updated": "2026-12-19"
+ },
+ {
+  "repo": "0xctx/pivotal-kb",
+  "description": "A YouTube channel becomes a searchable site with chat, updated on its own",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-kb/",
+  "jobs": 5,
+  "features": [
+   "agent",
+   "pages",
+   "queue",
+   "schedule",
+   "models",
+   "store"
+  ],
+  "updated": "2026-12-21"
+ },
+ {
+  "repo": "0xctx/pivotal-arcade",
+  "description": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-arcade/",
+  "jobs": 4,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills"
+  ],
+  "updated": "2026-12-21"
+ },
+ {
+  "repo": "0xctx/awesome-pivotal",
+  "description": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
+  "stars": 0,
+  "site": "https://0xctx.github.io/awesome-pivotal/",
+  "jobs": 3,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills",
+   "auto-merge"
+  ],
+  "updated": "2026-12-20"
+ },
+ {
+  "repo": "0xctx/pivotal-profile",
+  "description": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
   "stars": 0,
   "site": "",
   "jobs": 2,
   "features": [
    "agent",
-   "schedule",
-   "skills"
+   "schedule"
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
  },
  {
   "repo": "0xctx/pivotal-tracker",
@@ -158,7 +158,7 @@
    "models",
    "skills"
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-21"
  },
  {
   "repo": "0xctx/pivotal-starter",
@@ -175,6 +175,6 @@
    "skills",
    "mcp"
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-21"
  }
 ]
