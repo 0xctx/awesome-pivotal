@@ -1,13 +1,15 @@
 [
  {
-  "repo": "0xctx/pivotal-contrib",
-  "description": "AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR",
+  "repo": "0xctx/pivotal-audit",
+  "description": "Audit, fix and deploy Solidity on Base Sepolia: Slither, AI-written Foundry PoCs, and a deploy the audit gates",
   "stars": 0,
-  "site": "",
-  "jobs": 1,
+  "site": "https://0xctx.github.io/pivotal-audit/",
+  "jobs": 5,
   "features": [
    "agent",
    "issues",
+   "pages",
+   "schedule",
    "skills"
   ],
   "updated": "2026-12-18"
@@ -27,7 +29,7 @@
    "auto-merge",
    "store"
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "repo": "0xctx/pivotal-kb",
@@ -43,22 +45,7 @@
    "models",
    "store"
   ],
-  "updated": "2026-12-23"
- },
- {
-  "repo": "0xctx/pivotal-audit",
-  "description": "Audit, fix and deploy Solidity on Base Sepolia: Slither, AI-written Foundry PoCs, and a deploy the audit gates",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-audit/",
-  "jobs": 5,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "skills"
-  ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-24"
  },
  {
   "repo": "0xctx/pivotal-lab",
@@ -84,23 +71,7 @@
    "schedule",
    "skills"
   ],
-  "updated": "2026-12-23"
- },
- {
-  "repo": "0xctx/awesome-pivotal",
-  "description": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
-  "stars": 0,
-  "site": "https://0xctx.github.io/awesome-pivotal/",
-  "jobs": 3,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "skills",
-   "auto-merge"
-  ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-24"
  },
  {
   "repo": "0xctx/pivotal-piv",
@@ -118,6 +89,19 @@
   "updated": "2026-12-22"
  },
  {
+  "repo": "0xctx/pivotal-contrib",
+  "description": "AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR",
+  "stars": 0,
+  "site": "",
+  "jobs": 1,
+  "features": [
+   "agent",
+   "issues",
+   "skills"
+  ],
+  "updated": "2026-12-18"
+ },
+ {
   "repo": "0xctx/pivotal-arcade",
   "description": "Ask for a game in an issue. An AI builds it. It goes live with your name on it.",
   "stars": 0,
@@ -130,17 +114,21 @@
    "schedule",
    "skills"
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
  },
  {
-  "repo": "0xctx/pivotal-profile",
-  "description": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
+  "repo": "0xctx/awesome-pivotal",
+  "description": "Repos that run themselves: an awesome list of everything made with Pivotal, kept current by Pivotal",
   "stars": 0,
-  "site": "",
-  "jobs": 2,
+  "site": "https://0xctx.github.io/awesome-pivotal/",
+  "jobs": 3,
   "features": [
    "agent",
-   "schedule"
+   "issues",
+   "pages",
+   "schedule",
+   "skills",
+   "auto-merge"
   ],
   "updated": "2026-12-23"
  },
@@ -159,7 +147,7 @@
    "skills",
    "mcp"
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
  },
  {
   "repo": "0xctx/pivotal-tracker",
@@ -175,6 +163,18 @@
    "models",
    "skills"
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
+ },
+ {
+  "repo": "0xctx/pivotal-profile",
+  "description": "Your GitHub profile README, kept up to date by itself: latest work, stars, activity, a weekly AI line you approve",
+  "stars": 0,
+  "site": "",
+  "jobs": 2,
+  "features": [
+   "agent",
+   "schedule"
+  ],
+  "updated": "2026-12-24"
  }
 ]
