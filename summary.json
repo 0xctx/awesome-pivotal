@@ -3,8 +3,8 @@
   "discover": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-23T10:14:32Z",
-   "last_start": "2026-12-23T10:14:10Z",
+   "last_end": "2026-12-24T11:36:01Z",
+   "last_start": "2026-12-24T11:35:43Z",
    "last_status": "ok",
    "next_try": null,
    "reason": "",
@@ -18,7 +18,9 @@
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {}
+   "waiting": {
+    "goal": "2026-12-24T11:36:01Z"
+   }
   },
   "suggest": {
    "every": null,
@@ -220,8 +222,29 @@
    "status": "ok",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-24T11:35:50Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "discover",
+   "leg": "discover-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51576601655",
+   "start": "2026-12-24T11:35:43Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-23T10:15:08Z"
+ "updated": "2026-12-24T11:36:01Z"
 }
