@@ -4,13 +4,13 @@
   "defers": 0,
   "every": "1d",
   "kind": "script",
-  "last_end": "2026-12-24T11:36:01Z",
-  "last_start": "2026-12-24T11:35:43Z",
-  "last_status": "ok",
+  "last_end": "2026-12-25T13:58:09Z",
+  "last_start": "2026-12-25T13:57:51Z",
+  "last_status": "failed",
   "missing": [],
   "next_try": null,
-  "reason": "",
-  "run": "51576601655",
+  "reason": "exit 1: self._call_chain(*args) ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/ur",
+  "run": "51795920076",
   "waiting": {}
  },
  "doctor": {

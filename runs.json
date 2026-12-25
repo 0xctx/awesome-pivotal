@@ -229,5 +229,26 @@
 "gpu": null,
 "items_ok": 0,
 "items_failed": 0
+},
+{
+"leg": "discover-1",
+"job": "discover",
+"status": "failed",
+"start": "2026-12-25T13:57:51Z",
+"end": "2026-12-25T13:57:55Z",
+"issue": null,
+"pr": null,
+"merged": null,
+"model": null,
+"review": null,
+"rounds": null,
+"verify": null,
+"verdict": null,
+"emitted": 0,
+"run": "51795920076",
+"reason": "exit 1: self._call_chain(*args) ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/ur",
+"gpu": null,
+"items_ok": 0,
+"items_failed": 0
 }
 ]
