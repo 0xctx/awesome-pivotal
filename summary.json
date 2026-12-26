@@ -3,11 +3,11 @@
   "discover": {
    "every": "1d",
    "kind": "script",
-   "last_end": "2026-12-25T13:58:09Z",
-   "last_start": "2026-12-25T13:57:51Z",
-   "last_status": "failed",
+   "last_end": "2026-12-26T18:12:51Z",
+   "last_start": "2026-12-26T18:12:34Z",
+   "last_status": "ok",
    "next_try": null,
-   "reason": "exit 1: self._call_chain(*args) ^^^^^^^^^^^^^^^^^^^^^^^ File \"/usr/local/lib/python3.12/urllib/request.py\", line 492, in _call_chain result = func(*args) ^^^^^^^^^^^ File \"/usr/local/lib/python3.12/ur",
+   "reason": "",
    "waiting": {}
   },
   "site": {
@@ -18,7 +18,9 @@
    "last_status": "ok",
    "next_try": null,
    "reason": "",
-   "waiting": {}
+   "waiting": {
+    "goal": "2026-12-26T18:12:51Z"
+   }
   },
   "suggest": {
    "every": null,
@@ -283,8 +285,29 @@
    "status": "failed",
    "verdict": null,
    "verify": null
+  },
+  {
+   "emitted": 0,
+   "end": "2026-12-26T18:12:39Z",
+   "gpu": null,
+   "issue": null,
+   "items_failed": 0,
+   "items_ok": 0,
+   "job": "discover",
+   "leg": "discover-1",
+   "merged": null,
+   "model": null,
+   "pr": null,
+   "reason": "",
+   "review": null,
+   "rounds": null,
+   "run": "51987925405",
+   "start": "2026-12-26T18:12:34Z",
+   "status": "ok",
+   "verdict": null,
+   "verify": null
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T13:58:09Z"
+ "updated": "2026-12-26T18:12:51Z"
 }
