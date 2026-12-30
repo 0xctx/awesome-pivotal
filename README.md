@@ -52,7 +52,18 @@ Public repos with the topic `made-with-pivotal` and a `pivotal.toml`, most stars
 repo's own `discover` job. The tags say what each one uses.
 
 <!-- made-with-pivotal:start -->
-No repos yet: be the first. Add the topic `made-with-pivotal` to yours.
+- [0xctx/pivotal-contrib](https://github.com/0xctx/pivotal-contrib) - AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR. ★ 0 `agent · issues · skills`
+- [0xctx/pivotal-issue-to-pr](https://github.com/0xctx/pivotal-issue-to-pr) - AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request. [Live site](https://0xctx.github.io/pivotal-issue-to-pr/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-gpu](https://github.com/0xctx/pivotal-gpu) - Run open LLMs GGUF, llama.cpp on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser. [Live site](https://0xctx.github.io/pivotal-gpu/). ★ 0 `pages · schedule · models`
+- [0xctx/pivotal-youtube](https://github.com/0xctx/pivotal-youtube) - Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions. [Live site](https://0xctx.github.io/pivotal-youtube/). ★ 0 `agent · pages · queue · schedule · models · store`
+- [0xctx/pivotal-arcade](https://github.com/0xctx/pivotal-arcade) - AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is playable on GitHub Pages. [Live site](https://0xctx.github.io/pivotal-arcade/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-brain](https://github.com/0xctx/pivotal-brain) - Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki. [Live site](https://0xctx.github.io/pivotal/). ★ 0 `agent · issues · schedule · models · skills · auto-merge · store`
+- [0xctx/pivotal-profile](https://github.com/0xctx/pivotal-profile) - Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API key needed. ★ 0 `agent · schedule`
+- [0xctx/awesome-pivotal](https://github.com/0xctx/awesome-pivotal) - Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP servers. [Live site](https://0xctx.github.io/awesome-pivotal/). ★ 0 `agent · issues · pages · schedule · skills · auto-merge`
+- [0xctx/pivotal-bluesky](https://github.com/0xctx/pivotal-bluesky) - Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request. [Live site](https://0xctx.github.io/pivotal/). ★ 0 `agent · schedule · skills`
+- [0xctx/pivotal-starter](https://github.com/0xctx/pivotal-starter) - GitHub Actions template for AI agents: scheduled scripts, a website and issue-to-pull-request automation, set up in the browser. [Live site](https://0xctx.github.io/pivotal-starter/). ★ 0 `agent · issues · pages · schedule · models · skills · mcp`
+- [0xctx/pivotal-audit](https://github.com/0xctx/pivotal-audit) - Smart contract audit template: Slither, an AI agent and Foundry tests find and prove bugs, then deploy to Base Sepolia. [Live site](https://0xctx.github.io/pivotal-audit/). ★ 0 `agent · issues · pages · schedule · skills`
+- [0xctx/pivotal-charts](https://github.com/0xctx/pivotal-charts) - Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No server, no API key. [Live site](https://0xctx.github.io/pivotal-charts/). ★ 0 `agent · issues · pages · schedule · models · skills`
 <!-- made-with-pivotal:end -->
 
 ## Get listed

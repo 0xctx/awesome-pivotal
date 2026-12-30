@@ -1,1 +1,180 @@
-[]
+[
+ {
+  "repo": "0xctx/pivotal-contrib",
+  "description": "AI-prepared fixes for other people's public repos, pushed to your fork: you read the diff and open the PR",
+  "stars": 0,
+  "site": "",
+  "updated": "2026-12-18",
+  "jobs": 1,
+  "features": [
+   "agent",
+   "issues",
+   "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-issue-to-pr",
+  "description": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-issue-to-pr/",
+  "updated": "2026-12-30",
+  "jobs": 5,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-gpu",
+  "description": "Run open LLMs GGUF, llama.cpp on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-gpu/",
+  "updated": "2026-12-30",
+  "jobs": 3,
+  "features": [
+   "pages",
+   "schedule",
+   "models"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-youtube",
+  "description": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-youtube/",
+  "updated": "2026-12-30",
+  "jobs": 5,
+  "features": [
+   "agent",
+   "pages",
+   "queue",
+   "schedule",
+   "models",
+   "store"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-arcade",
+  "description": "AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is playable on GitHub Pages.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-arcade/",
+  "updated": "2026-12-30",
+  "jobs": 4,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-brain",
+  "description": "Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal/",
+  "updated": "2026-12-30",
+  "jobs": 4,
+  "features": [
+   "agent",
+   "issues",
+   "schedule",
+   "models",
+   "skills",
+   "auto-merge",
+   "store"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-profile",
+  "description": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API key needed.",
+  "stars": 0,
+  "site": "",
+  "updated": "2026-12-30",
+  "jobs": 2,
+  "features": [
+   "agent",
+   "schedule"
+  ]
+ },
+ {
+  "repo": "0xctx/awesome-pivotal",
+  "description": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP servers.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/awesome-pivotal/",
+  "updated": "2026-12-30",
+  "jobs": 3,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills",
+   "auto-merge"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-bluesky",
+  "description": "Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal/",
+  "updated": "2026-12-30",
+  "jobs": 2,
+  "features": [
+   "agent",
+   "schedule",
+   "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-starter",
+  "description": "GitHub Actions template for AI agents: scheduled scripts, a website and issue-to-pull-request automation, set up in the browser.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-starter/",
+  "updated": "2026-12-30",
+  "jobs": 7,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "models",
+   "skills",
+   "mcp"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-audit",
+  "description": "Smart contract audit template: Slither, an AI agent and Foundry tests find and prove bugs, then deploy to Base Sepolia.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-audit/",
+  "updated": "2026-12-30",
+  "jobs": 5,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-charts",
+  "description": "Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No server, no API key.",
+  "stars": 0,
+  "site": "https://0xctx.github.io/pivotal-charts/",
+  "updated": "2026-12-30",
+  "jobs": 4,
+  "features": [
+   "agent",
+   "issues",
+   "pages",
+   "schedule",
+   "models",
+   "skills"
+  ]
+ }
+]
