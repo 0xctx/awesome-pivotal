@@ -4,7 +4,7 @@
   "description": "Private AI second brain on GitHub: save notes from your phone as issues, and an AI agent files them in a Markdown wiki.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal/",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "jobs": 4,
   "features": [
    "agent",
@@ -21,7 +21,7 @@
   "description": "Run open LLMs GGUF, llama.cpp on your own free Modal or Kaggle GPU, benchmark them and chat with them in a browser.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal-gpu/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": 3,
   "features": [
    "pages",
@@ -34,7 +34,7 @@
   "description": "AI coding workflow for GitHub: turn an issue into a spec, a reviewed plan and one tested pull request.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal-issue-to-pr/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": 5,
   "features": [
    "agent",
@@ -45,15 +45,19 @@
   ]
  },
  {
-  "repo": "0xctx/pivotal-profile",
-  "description": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API key needed.",
+  "repo": "0xctx/awesome-pivotal",
+  "description": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP servers.",
   "stars": 0,
-  "site": "",
-  "updated": "2026-12-30",
-  "jobs": 2,
+  "site": "https://0xctx.github.io/awesome-pivotal/",
+  "updated": "2026-12-31",
+  "jobs": 3,
   "features": [
    "agent",
-   "schedule"
+   "issues",
+   "pages",
+   "schedule",
+   "skills",
+   "auto-merge"
   ]
  },
  {
@@ -61,7 +65,7 @@
   "description": "AI game generator on GitHub: describe a browser game in an issue, an AI agent builds it, you approve it, and it is playable on GitHub Pages.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal-arcade/",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "jobs": 4,
   "features": [
    "agent",
@@ -76,7 +80,7 @@
   "description": "Bluesky scheduler on GitHub Actions: an AI agent drafts a post each day, you approve it by merging a pull request.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal/",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "jobs": 2,
   "features": [
    "agent",
@@ -89,7 +93,7 @@
   "description": "Turn a YouTube channel into a searchable website with AI summaries and chat, updated by GitHub Actions.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal-youtube/",
-  "updated": "2026-12-30",
+  "updated": "2027-01-01",
   "jobs": 5,
   "features": [
    "agent",
@@ -101,19 +105,20 @@
   ]
  },
  {
-  "repo": "0xctx/awesome-pivotal",
-  "description": "Awesome list of GitHub repos that run themselves: AI agent templates, GitHub Actions automation, agent skills and MCP servers.",
+  "repo": "0xctx/pivotal-starter",
+  "description": "GitHub Actions template for AI agents: scheduled scripts, a website and issue-to-pull-request automation, set up in the browser.",
   "stars": 0,
-  "site": "https://0xctx.github.io/awesome-pivotal/",
-  "updated": "2026-12-30",
-  "jobs": 3,
+  "site": "https://0xctx.github.io/pivotal-starter/",
+  "updated": "2026-12-31",
+  "jobs": 7,
   "features": [
    "agent",
    "issues",
    "pages",
    "schedule",
+   "models",
    "skills",
-   "auto-merge"
+   "mcp"
   ]
  },
  {
@@ -132,28 +137,11 @@
   ]
  },
  {
-  "repo": "0xctx/pivotal-starter",
-  "description": "GitHub Actions template for AI agents: scheduled scripts, a website and issue-to-pull-request automation, set up in the browser.",
-  "stars": 0,
-  "site": "https://0xctx.github.io/pivotal-starter/",
-  "updated": "2026-12-30",
-  "jobs": 7,
-  "features": [
-   "agent",
-   "issues",
-   "pages",
-   "schedule",
-   "models",
-   "skills",
-   "mcp"
-  ]
- },
- {
   "repo": "0xctx/pivotal-charts",
   "description": "Git scraping template: chart any public JSON API with GitHub Actions, free, with a live dashboard and RSS alerts. No server, no API key.",
   "stars": 0,
   "site": "https://0xctx.github.io/pivotal-charts/",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "jobs": 4,
   "features": [
    "agent",
@@ -162,6 +150,18 @@
    "schedule",
    "models",
    "skills"
+  ]
+ },
+ {
+  "repo": "0xctx/pivotal-profile",
+  "description": "Auto-updating GitHub profile README template: latest repos, stars and activity, refreshed by GitHub Actions. No API key needed.",
+  "stars": 0,
+  "site": "",
+  "updated": "2027-01-01",
+  "jobs": 2,
+  "features": [
+   "agent",
+   "schedule"
   ]
  }
 ]
